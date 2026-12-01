@@ -4,7 +4,7 @@ Aplicación para controlar el dinero que vas a recibir, el que debes, lo que gas
 
 ## Instalar
 
-Abre la dirección publicada de la app (GitHub Pages) y:
+Abre <https://manuelrodriguez176.github.io/mi-dinero/> y:
 
 - **Android (Chrome):** pulsa **Instalar app**, o el menú ⋮ → **Instalar aplicación** / **Agregar a pantalla principal**.
 - **Computadora (Chrome o Edge):** pulsa **Instalar app**, o el icono de instalar en la barra de direcciones.
