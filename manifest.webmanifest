@@ -1,0 +1,17 @@
+{
+  "name": "Mi Dinero",
+  "short_name": "Mi Dinero",
+  "description": "Controla el dinero que vas a recibir, el que debes, lo que gastas y lo que ahorras.",
+  "lang": "es",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f1713",
+  "theme_color": "#14231d",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
